@@ -1,6 +1,4 @@
-You'd add new recipes to Tablesaw via a tablesaw recipe datapack.
-
-Make your datapack in `src/main/resources/data/<modid>/custom_recipes/tablesaw`
+Make your tablesaw recipes in `src/main/resources/data/<modid>/custom_recipes/tablesaw`
 
 Example of adding a 1:1 recipe:
 ```
