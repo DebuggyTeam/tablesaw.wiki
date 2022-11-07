@@ -1,6 +1,6 @@
 You'd add new recipes to Tablesaw via a tablesaw recipe datapack. The instructions to successfully creating and testing the datapack are as follows:
 
-- First, navigate to the `datapacks` folder in `.minecraft/saves/<world_name>`.
+- First, navigate to the `datapacks` folder in `.minecraft/saves/<world_name>` if you're a user, if you're a modder, go to `src/main/resources/data/<modid>/custom_recipes/tablesaw`.
 
 - Second, create a folder for your tablesaw recipe datapack and rename it.
 
