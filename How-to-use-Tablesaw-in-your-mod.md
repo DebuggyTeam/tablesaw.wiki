@@ -50,8 +50,10 @@ In `src/main/java/com/example/<modID>/`, add a file named `TableSawIntegration`a
 public class TableSawIntegration implements TableSawCompat {
     @Override
     public void run(TableSawAPI api) {
-        // api.registerTableSawRecipe(item, itemCount, itemStack); this is how you'd add Tablesaw recipes.
-        // LOGGER.info("Someone ate a debuggy block today"); this is helpful for ensuring your recipes are actually loaded.
+        // This is how you'd add Tablesaw recipes.
+        api.registerTableSawRecipe(item, itemCount, itemStack);
+        // This is helpful for ensuring your recipes are actually loaded.
+        LOGGER.info("Someone ate a debuggy block today");
     }
 }
 ```
