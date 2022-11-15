@@ -43,9 +43,9 @@ In `quilt.mod.json`, add
 }
 ```
 
-In `src/main/java/com/example/<modID>/`, add a java file named `TableSawIntegration`and populate it with the following:
+In `src/main/java/com/example/<modID>/`, add a java file named `TableSawImplementation`and populate it with the following:
 ```java
-public class TableSawIntegration implements TableSawCompat {
+public class TableSawImplementation implements TableSawCompat {
     @Override
     public void run(TableSawAPI api) {
         // This is how you'd add Tablesaw recipes.
