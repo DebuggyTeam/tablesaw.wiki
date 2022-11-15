@@ -45,7 +45,7 @@ In `quilt.mod.json`, add
 }
 ```
 
-In `src/main/java/com/example/<modID>/`, add a file named `TableSawIntegration`and populate it with the following:
+In `src/main/java/com/example/<modID>/`, add a java file named `TableSawIntegration`and populate it with the following:
 ```java
 public class TableSawIntegration implements TableSawCompat {
     @Override
