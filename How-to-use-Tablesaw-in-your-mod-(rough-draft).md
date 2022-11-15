@@ -1,8 +1,6 @@
 # With JSON
 
-Make your tablesaw recipes in `src/main/resources/data/<modid>/custom_recipes/tablesaw`
-
-Example of adding a 1:1 recipe:
+In `src/main/resources/data/<modid>/custom_recipes/tablesaw`, add the following for registering a 1:1 recipe.
 ```json
 {
     "input": "minecraft:oak_planks",
@@ -10,7 +8,7 @@ Example of adding a 1:1 recipe:
 }
 ```
 
-Example of adding a recipe that takes more than one item and outputs more than one item:
+In `src/main/resources/data/<modid>/custom_recipes/tablesaw`, add the following for registering a recipe that takes more than one item and outputs more than one item.
 ```json
 {
     "input": {
