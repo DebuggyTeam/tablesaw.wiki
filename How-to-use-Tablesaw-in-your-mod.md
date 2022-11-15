@@ -1,3 +1,4 @@
+Fyi, this is a rough draft.
 # With JSON
 
 In `src/main/resources/data/<modid>/custom_recipes/tablesaw`, add the following for registering a 1:1 recipe.
