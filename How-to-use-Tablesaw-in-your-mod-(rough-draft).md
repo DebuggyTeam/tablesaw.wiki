@@ -40,8 +40,8 @@ Note: You can get [version IDs here](https://modrinth.com/mod/tablesaw/versions)
 In `quilt.mod.json`, add
 ```json
 "entrypoints": {
-	"init": "com.example.<modID>.ExampleMod",
-	"tablesaw": "com.example.<modID>.TableSawImplementation"
+    "init": "com.example.<modID>.ExampleMod",
+    "tablesaw": "com.example.<modID>.TableSawImplementation"
 }
 ```
 
