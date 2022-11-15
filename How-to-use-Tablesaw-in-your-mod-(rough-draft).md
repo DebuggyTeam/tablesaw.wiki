@@ -24,7 +24,7 @@ Example of adding a recipe that takes more than one item and outputs more than o
 }
 ```
 
-# With Gradle (rough draft)
+# With Gradle
 Tablesaw uses the Modrinth Maven, so if you are not sure on how to use the maven, [read here](https://docs.modrinth.com/docs/tutorials/maven/).
 
 In `build.gradle` add:
