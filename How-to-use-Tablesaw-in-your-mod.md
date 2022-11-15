@@ -3,7 +3,7 @@
 Make your tablesaw recipes in `src/main/resources/data/<modid>/custom_recipes/tablesaw`
 
 Example of adding a 1:1 recipe:
-```
+```json
 {
     "input": "minecraft:oak_planks",
     "result": "minecraft:oak_button"
@@ -11,7 +11,7 @@ Example of adding a 1:1 recipe:
 ```
 
 Example of adding a recipe that takes more than one item and outputs more than one item:
-```
+```json
 {
     "input": {
         "item": "minecraft:oak_planks",
@@ -38,7 +38,7 @@ dependencies {
 Note: You can get [version IDs here](https://modrinth.com/mod/tablesaw/versions).
 
 In `quilt.mod.json`, add
-```
+```json
 "entrypoints": {
 	"init": "com.example.<modID>.ExampleMod",
 	"tablesaw": "com.example.<modID>.TableSawImplementation"
@@ -46,7 +46,7 @@ In `quilt.mod.json`, add
 ```
 
 In `src/main/java/com/example/<modID>/`, add a file named `TableSawIntegration`and populate it with the following:
-```
+```java
 public class TableSawIntegration implements TableSawCompat {
     @Override
     public void run(TableSawAPI api) {
