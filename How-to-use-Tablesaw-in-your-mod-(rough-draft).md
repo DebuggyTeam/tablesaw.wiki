@@ -8,7 +8,7 @@ In `src/main/resources/data/<modid>/custom_recipes/tablesaw`, add the following 
 }
 ```
 
-In `src/main/resources/data/<modid>/custom_recipes/tablesaw`, add the following for registering a recipe that takes more than one item and outputs more than one item.
+or, add the following for registering a recipe that takes more than one item and outputs more than one item.
 ```json
 {
     "input": {
