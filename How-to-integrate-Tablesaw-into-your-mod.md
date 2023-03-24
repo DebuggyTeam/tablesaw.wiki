@@ -30,24 +30,28 @@ In `build.gradle` add:
 dependencies {
     // Your other dependencies for your project
 
-    modImplementation "maven.modrinth:tablesaw:<versionID>"
+    modImplementation "maven.modrinth:arch-ex:<versionID>"
 }
 ```
-Note: You can get [version IDs here](https://modrinth.com/mod/arch-ex/versions).
+Note: You can get [version IDs here](https://modrinth.com/mod/tablesaw/versions).
 
 In `quilt.mod.json`, add
 ```json
 "entrypoints": {
     "init": "com.example.<modID>.ExampleMod",
-    //arch-ex entrypoint?
+    "tablesaw": "com.example.<modID>.TableSawImplementation"
 }
 ```
 
 In `src/main/java/com/example/<modID>/`, add a java file named `TableSawImplementation`and populate it with the following:
 ```java
-public final class ExampleModBlockGroups {
-    public static final BlockGroup SOMETHING = BlockGroup.of(
-        //example mod blocks
-    );
+public class TableSawImplementation implements TableSawCompat {
+    @Override
+    public void run(TableSawAPI api) {
+        // This is how you'd add Tablesaw recipes.
+        api.registerTableSawRecipe(item, itemCount, itemStack);
+        // This is helpful for ensuring your recipes are actually loaded.
+        LOGGER.info("Someone ate a debuggy block today");
+    }
 }
 ```
